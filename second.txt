@@ -1,0 +1,17 @@
+//that was the link of repository
+https://github.com/avishekroyyash/my-first-github.git
+
+//push command of repository || or create a new repository on the command line
+
+git init // one time use to push all project/file into github
+git add . // add all file 
+git commit -m "first commit" // what is changing just say for understanding and set email and username
+git branch -M main 
+git remote add origin https://github.com/avishekroyyash/my-first-github.git
+git push -u origin main
+
+//or push an existing repository from the command line
+
+git remote add origin https://github.com/avishekroyyash/my-first-github.git
+git branch -M main
+git push -u origin main
